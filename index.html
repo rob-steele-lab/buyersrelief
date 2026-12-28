@@ -4,127 +4,262 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buyer's Relief | Free Cheat Sheet: The 1-Page Mortgage Freedom Cheat Sheet</title>
-<meta name="description" content="What if paying off your mortgage within the next few years was possible without making extra payments or changing your lifestyle? Unlock The 1-Page Mortgage Freedom Cheat Sheet, a free visual reference on how mortgage interest works, plus the Micro-Training Video.">
+<meta name="description" content="What if paying off your mortgage within the next few years was possible without making extra payments or changing your lifestyle? Unlock The 1-Page Mortgage Freedom Cheat Sheet, a free visual reference on how mortgage interest works.">
 <meta property="og:title" content="Buyer's Relief | Free Cheat Sheet: The 1-Page Mortgage Freedom Cheat Sheet">
-<meta property="og:description" content="What if paying off your mortgage within the next few years was possible without making extra payments or changing your lifestyle? Unlock The 1-Page Mortgage Freedom Cheat Sheet, a free visual reference on how mortgage interest works, plus the Micro-Training Video.">
-<meta property="og:image" content="https://rob-steele-lab.github.io/buyersrelief/assets/images/mfm-flip-share-og-1200x630.jpg">
+<meta property="og:description" content="What if paying off your mortgage within the next few years was possible without making extra payments or changing your lifestyle? Unlock The 1-Page Mortgage Freedom Cheat Sheet, a free visual reference on how mortgage interest works.">
+<meta property="og:image" content="https://rob-steele-lab.github.io/buyersrelief/assets/images/mortgage-freedom-cheat-sheet-share.jpg">
 <meta property="og:url" content="https://rob-steele-lab.github.io/buyersrelief/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Buyer's Relief | Free Cheat Sheet: The 1-Page Mortgage Freedom Cheat Sheet">
-<meta name="twitter:description" content="What if paying off your mortgage within the next few years was possible without making extra payments or changing your lifestyle? Unlock The 1-Page Mortgage Freedom Cheat Sheet, a free visual reference on how mortgage interest works, plus the Micro-Training Video.">
-<meta name="twitter:image" content="https://rob-steele-lab.github.io/buyersrelief/assets/images/mfm-flip-share-og-1200x630.jpg">
+<meta name="twitter:description" content="What if paying off your mortgage within the next few years was possible without making extra payments or changing your lifestyle? Unlock The 1-Page Mortgage Freedom Cheat Sheet, a free visual reference on how mortgage interest works.">
+<meta name="twitter:image" content="https://rob-steele-lab.github.io/buyersrelief/assets/images/mortgage-freedom-cheat-sheet-share.jpg">
 <link rel="icon" href="assets/images/mfm-flip-favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/mfm-brand.css">
 <style>
-.hero-dark { padding: 14px 0 22px; }
-.hero-header {
-  text-align: center;
-  max-width: 960px;
-  margin: 0 auto 14px;
-}
-.hero-h1 {
-  font-family: var(--font-serif);
-  font-size: clamp(21px, 2.3vw, 31px);
-  font-weight: 800;
-  line-height: 1.13;
-  letter-spacing: -0.015em;
-  color: #FFFFFF;
-  margin-bottom: 6px;
-}
-.hero-sub {
-  font-size: clamp(14px, 1.25vw, 16.5px);
-  line-height: 1.4;
-  color: #FCD34D;
-  font-weight: 600;
-  margin: 0;
-}
-.home-hero-grid {
-  display: grid;
-  grid-template-columns: 1.22fr 0.78fr;
-  gap: 24px;
-  align-items: start;
-}
-.hero-bundle-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
-}
-.bundle-pill {
-  font-size: 11.5px;
-  font-weight: 700;
-  color: #E2E8F0;
-  background: rgba(30, 41, 59, 0.9);
-  border: 1px solid rgba(148, 163, 184, 0.25);
-  border-radius: 999px;
-  padding: 5px 11px;
-}
-.optin-title {
-  font-family: var(--font-serif);
-  font-size: 19px;
-  font-weight: 800;
-  color: var(--slate-900);
-  margin-bottom: 4px;
-}
-.optin-sub {
-  font-size: 12.5px;
-  color: var(--slate-600);
-  margin: 0 0 10px;
-  line-height: 1.42;
-}
-.home-optin-card { padding: 18px 20px; }
-.home-optin-card .field-group { margin-bottom: 9px; }
-.home-optin-card .field-input { padding: 10px 12px; font-size: 14.5px; }
-.home-optin-card .consent-row { margin: 8px 0 11px; font-size: 11.5px; }
-.home-optin-card .btn-copper { padding: 13px 18px; font-size: 15px; }
-.split-bar-row { margin-bottom: 16px; }
-.split-bar-head {
-  display: flex;
-  justify-content: space-between;
-  font-size: 13.5px;
-  font-weight: 700;
-  margin-bottom: 6px;
-}
-.split-track {
-  display: flex;
-  height: 28px;
-  border-radius: 8px;
+.cs-hero {
+  position: relative;
+  isolation: isolate;
   overflow: hidden;
-  background: var(--slate-200);
-  gap: 2px;
+  padding: 24px 0 36px;
+  background:
+    radial-gradient(ellipse 55% 65% at 24% 68%, rgba(200,125,69,.30), transparent 72%),
+    radial-gradient(ellipse 45% 55% at 90% 10%, rgba(217,119,6,.16), transparent 72%),
+    linear-gradient(155deg,#0B1120 0%,#0F172A 55%,#172338 100%);
 }
-.split-interest {
-  background: linear-gradient(90deg, #C2410C, #D97706);
-  color: #FFFFFF;
-  font-size: 12px;
-  font-weight: 800;
-  display: flex;
-  align-items: center;
-  padding-left: 10px;
+.cs-hero::before {
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:48px 48px;
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent 95%);
+  -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent 95%);
 }
-.split-principal {
-  background: #10B981;
-  color: #FFFFFF;
-  font-size: 11.5px;
-  font-weight: 800;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.cs-wrap { max-width:1200px; }
+.cs-intro { text-align:center; max-width:1080px; margin:0 auto 24px; }
+.cs-intro .eyebrow { margin:0 0 12px; color:#F6C99F; background:rgba(200,125,69,.14); border-color:rgba(232,172,117,.48); }
+.cs-intro .eyebrow::before { content:""; width:6px; height:6px; border-radius:50%; background:#E8AC75; box-shadow:0 0 0 3px rgba(232,172,117,.18); }
+.hero-h1 { font-family:var(--font-serif); font-size:clamp(34px,3.25vw,46px); font-weight:800; line-height:1.09; letter-spacing:-.022em; color:#fff; margin:0 auto 12px; text-wrap:balance; }
+.hero-sub { font-size:18px; line-height:1.45; color:#F3C99F; font-weight:600; margin:0; }
+.cs-grid { display:grid; grid-template-columns:minmax(0,1fr) 410px; gap:36px; align-items:center; }
+.cs-showcase { display:grid; grid-template-columns:minmax(0,290px) minmax(0,1fr); gap:30px; align-items:center; min-width:0; }
+.cs-mock { position:relative; width:100%; max-width:310px; margin:0 auto; padding:0 0 17px; }
+.cs-mock::before { content:""; position:absolute; inset:12% -8% 5% -8%; background:radial-gradient(ellipse,rgba(232,172,117,.38),transparent 70%); filter:blur(18px); z-index:-1; }
+.cs-document { position:relative; padding:9px; background:linear-gradient(145deg,#475569,#1E293B 45%,#0B1120); border:1px solid rgba(255,255,255,.25); border-radius:18px; box-shadow:0 28px 50px rgba(0,0,0,.48),0 0 0 1px rgba(0,0,0,.25),0 0 65px rgba(200,125,69,.22); transform:rotate(-2deg); }
+.cs-document::before { content:""; position:absolute; inset:5px -9px -7px 9px; border-radius:18px; border:1px solid rgba(232,172,117,.38); background:rgba(200,125,69,.13); z-index:-1; transform:rotate(4deg); }
+.cs-document img { width:100%; height:auto; border-radius:10px; background:#fff; }
+.cs-pill { position:absolute; z-index:2; left:50%; bottom:0; transform:translateX(-50%); white-space:nowrap; padding:8px 14px; border-radius:999px; background:#FFF8EE; color:#0F172A; border:1px solid #E8AC75; box-shadow:0 8px 22px rgba(0,0,0,.35); font-size:10.5px; line-height:1.2; font-weight:800; letter-spacing:.065em; }
+.cs-benefits-title { font-family:var(--font-serif); font-size:25px; line-height:1.2; color:#fff; margin:0 0 20px; }
+.cs-benefits ul { list-style:none; margin:0; padding:0; display:grid; gap:0; }
+.cs-benefits li { display:grid; grid-template-columns:34px minmax(0,1fr); gap:13px; padding:15px 0; border-top:1px solid rgba(148,163,184,.20); }
+.cs-benefits li:last-child { border-bottom:1px solid rgba(148,163,184,.20); }
+.cs-num { display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:10px; background:rgba(200,125,69,.16); border:1px solid rgba(232,172,117,.4); color:#F3C99F; font-family:var(--font-serif); font-size:15px; font-weight:700; }
+.cs-benefits strong { display:block; color:#fff; font-size:16px; line-height:1.3; margin:0 0 4px; font-weight:800; }
+.cs-benefits p { margin:0; color:#CBD5E1; font-size:14px; line-height:1.5; }
+#optin-card { scroll-margin-top:76px; min-width:0; }
+.home-optin-card { position:relative; background:#FFFDF9; padding:26px 26px 22px; border:1px solid rgba(255,255,255,.8); border-top:5px solid #C87D45; border-radius:20px; box-shadow:0 30px 70px rgba(0,0,0,.4); }
+.cs-card-kicker { color:#9A4F22; font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; margin:0 0 9px; }
+.hero-dark .home-optin-card .optin-title { font-family:var(--font-serif); font-size:29px; font-weight:800; line-height:1.15; letter-spacing:-.015em; color:#0F172A; margin:0 0 10px; }
+.optin-sub { font-size:13.5px; color:#475569; margin:0 0 20px; line-height:1.5; }
+.home-optin-card .field-group { margin-bottom:13px; }
+.home-optin-card .field-label { font-size:12.5px; margin-bottom:5px; }
+.home-optin-card .field-input { padding:12px 13px; font-size:15px; line-height:1.3; border-radius:10px; }
+.home-optin-card .consent-row { margin:12px 0 16px; font-size:11.5px; line-height:1.45; }
+.cs-hero .btn-copper, .cs-lower-cta {
+  background:linear-gradient(135deg,#B85F2C 0%,#A94F22 100%);
+  color:#fff; border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 10px 24px rgba(169,79,34,.32),inset 0 1px 0 rgba(255,255,255,.18);
 }
-.mobile-cta-bar { display: none; }
-@media (max-width: 900px) {
-  .home-hero-grid { grid-template-columns: 1fr; gap: 16px; }
-  .hero-header { text-align: left; margin-bottom: 10px; }
-  .hero-h1 { font-size: 21px; line-height: 1.15; margin-bottom: 6px; }
-  .hero-sub { font-size: 13.5px; }
-  .hero-bundle-pills { display: none; }
-  .hero-dark { padding: 12px 0 22px; }
-  .mobile-cta-bar { display: block; margin-top: 10px; }
-  .optin-card-wrap { margin-top: 4px; }
+.home-optin-card .btn-copper { padding:15px 18px; font-size:16px; line-height:1.25; }
+.cs-reassurance { margin:12px 0 0; text-align:center; color:#475569; font-size:12px; line-height:1.4; font-weight:600; }
+.mobile-cta-bar { display:none; }
+.split-bar-row { margin-bottom:16px; }
+.split-bar-head { display:flex; justify-content:space-between; gap:8px; font-size:13.5px; font-weight:700; margin-bottom:6px; }
+.split-track { display:flex; height:28px; border-radius:8px; overflow:hidden; background:var(--slate-200); gap:2px; }
+.split-interest { background:linear-gradient(90deg,#C2410C,#D97706); color:#fff; font-size:12px; font-weight:800; display:flex; align-items:center; padding-left:10px; }
+.split-principal { background:#10B981; color:#06281E; font-size:11.5px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+
+@media (min-width:901px) and (max-height:780px) {
+ .cs-hero { padding:18px 0 26px; }
+ .cs-intro { margin-bottom:18px; }
+ .cs-intro .eyebrow { margin-bottom:9px; padding:4px 12px; }
+ .hero-h1 { font-size:36px; margin-bottom:9px; }
+ .hero-sub { font-size:16.5px; }
+ .cs-grid { grid-template-columns:minmax(0,1fr) 400px; gap:30px; }
+ .cs-showcase { grid-template-columns:minmax(0,265px) minmax(0,1fr); gap:24px; }
+ .cs-benefits-title { font-size:22px; margin-bottom:12px; }
+ .cs-benefits li { padding:12px 0; }
+ .home-optin-card { padding:20px 24px 17px; }
+ .cs-card-kicker { margin-bottom:6px; }
+ .hero-dark .home-optin-card .optin-title { font-size:26px; margin-bottom:7px; }
+ .optin-sub { margin-bottom:14px; }
+ .home-optin-card .field-group { margin-bottom:10px; }
+ .home-optin-card .field-input { padding:10px 12px; }
+ .home-optin-card .consent-row { margin:10px 0 12px; }
+ .home-optin-card .btn-copper { padding:13px 18px; }
+ .cs-reassurance { margin-top:10px; }
+}
+@media (min-width:901px) and (max-width:1100px) {
+ .cs-grid { grid-template-columns:minmax(0,1fr) 350px; gap:24px; }
+ .cs-showcase { grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:20px; }
+ .cs-benefits li { grid-template-columns:1fr; gap:6px; }
+ .cs-pill { font-size:9px; padding:7px 9px; letter-spacing:.02em; }
+}
+@media (max-width:900px) {
+ .cs-hero { padding:20px 0 30px; }
+ .cs-intro { text-align:left; margin-bottom:16px; }
+ .cs-intro .eyebrow { margin-bottom:11px; font-size:10px; letter-spacing:.08em; padding:5px 10px; }
+ .hero-h1 { font-size:29px; line-height:1.13; margin-bottom:10px; text-wrap:wrap; }
+ .hero-sub { font-size:15px; line-height:1.45; }
+ .cs-grid { display:flex; flex-direction:column; align-items:stretch; gap:24px; }
+ .cs-showcase { display:flex; flex-direction:column; align-items:stretch; gap:20px; }
+ .cs-mock { max-width:280px; }
+ .mobile-cta-bar { display:block; }
+ .mobile-cta-bar .btn-copper { padding:14px 18px; font-size:16px; line-height:1.25; }
+ .cs-mobile-note { text-align:center; margin:8px 0 0; font-size:12px; color:#CBD5E1; line-height:1.4; }
+ .cs-benefits-title { font-size:23px; margin-bottom:12px; }
+ .home-optin-card { padding:24px 20px 20px; }
+ .hero-dark .home-optin-card .optin-title { font-size:27px; }
+ .home-optin-card .field-input { font-size:16px; }
+}
+@media (max-width:600px) {
+ .cs-hero { padding:16px 0 28px; }
+ .cs-intro { margin-bottom:15px; }
+ .hero-h1 { font-size:27px; }
+ .cs-showcase { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); column-gap:16px; row-gap:22px; align-items:center; }
+ .cs-mock { grid-column:1; grid-row:1; max-width:none; padding-bottom:0; }
+ .cs-document { padding:5px; border-radius:11px; }
+ .cs-document::before { border-radius:11px; inset:4px -5px -5px 5px; }
+ .cs-document img { border-radius:6px; }
+ .cs-pill { position:static; display:none; }
+ .cs-mobile-side { grid-column:2; grid-row:1; min-width:0; }
+ .cs-side-pill { display:inline-block; padding:6px 9px; border:1px solid rgba(232,172,117,.5); background:rgba(200,125,69,.15); color:#F6C99F; border-radius:999px; font-size:9.5px; line-height:1.3; font-weight:800; letter-spacing:.04em; }
+ .cs-side-title { font-family:var(--font-serif); color:#fff; font-size:23px; line-height:1.15; margin:12px 0 9px; }
+ .cs-side-copy { color:#CBD5E1; font-size:13px; line-height:1.5; margin:0; }
+ .mobile-cta-bar { grid-column:1 / -1; grid-row:2; margin-top:-6px; }
+ .cs-benefits { grid-column:1 / -1; grid-row:3; }
+ .cs-benefits li { padding:13px 0; }
+}
+@media (min-width:601px) { .cs-mobile-side { display:none; } }
+@media (max-width:380px) {
+ .cs-hero { padding-top:13px; }
+ .cs-intro { margin-bottom:13px; }
+ .cs-intro .eyebrow { margin-bottom:9px; font-size:9.5px; letter-spacing:.055em; }
+ .hero-h1 { font-size:25px; margin-bottom:8px; }
+ .hero-sub { font-size:14px; }
+ .cs-showcase { column-gap:13px; }
+ .cs-side-title { font-size:21px; }
+ .cs-side-copy { font-size:12.5px; }
+ .split-bar-head { font-size:12px; flex-wrap:wrap; }
+}
+
+@media (max-width:600px) {
+ .cs-mock { padding-bottom:0; }
+ .cs-pill { display:block; position:static; transform:none; width:max-content; max-width:100%; margin:12px auto 0; white-space:normal; text-align:center; font-size:9px; letter-spacing:.025em; padding:6px 8px; }
+}
+/* Final responsive arrangement */
+@media (min-width:901px) {
+ .cs-hero { padding:28px 0 36px; }
+ .cs-wrap { max-width:1280px; padding-left:32px; padding-right:32px; display:grid; grid-template-columns:minmax(0,1fr) 430px; grid-template-rows:auto 1fr; column-gap:36px; row-gap:22px; }
+ .cs-grid { display:contents; }
+ .cs-intro { grid-column:1; grid-row:1; text-align:left; margin:0; max-width:none; }
+ .cs-intro .eyebrow { margin-bottom:12px; }
+ .hero-h1 { font-size:38px; line-height:1.1; margin-bottom:12px; }
+ .hero-sub { font-size:17px; }
+ .cs-showcase { grid-column:1; grid-row:2; align-self:center; grid-template-columns:minmax(0,275px) minmax(0,1fr); gap:28px; }
+ .cs-mock { max-width:300px; }
+ #optin-card { grid-column:2; grid-row:1 / span 2; align-self:start; margin-top:0; }
+ .home-optin-card { padding:28px 26px 24px; }
+ .cs-card-kicker { margin-bottom:10px; }
+ .hero-dark .home-optin-card .optin-title { font-size:31px; margin-bottom:10px; }
+ .optin-sub { font-size:13.5px; letter-spacing:0; white-space:normal; margin-bottom:20px; }
+ .home-optin-card .field-group { margin-bottom:14px; }
+ .home-optin-card .field-input { padding:12px 13px; }
+ .home-optin-card .consent-row { margin:12px 0 18px; }
+ .home-optin-card .btn-copper { padding:15px 18px; }
+ .cs-benefits-title { font-size:23px; margin-bottom:12px; }
+ .cs-benefits li { grid-template-columns:30px minmax(0,1fr); gap:11px; padding:12px 0; }
+ .cs-num { width:30px; height:30px; display:flex; }
+ .cs-benefits strong { font-size:15.5px; }
+ .cs-benefits p { font-size:13.5px; line-height:1.45; }
+}
+@media (min-width:1360px) {
+ .cs-hero { padding:40px 0 48px; }
+ .cs-wrap { grid-template-columns:minmax(0,1fr) 450px; column-gap:48px; row-gap:28px; }
+ .hero-h1 { font-size:43px; }
+ .hero-sub { font-size:18px; }
+ .cs-showcase { grid-template-columns:minmax(0,310px) minmax(0,1fr); gap:32px; }
+ .cs-mock { max-width:320px; }
+ .home-optin-card { padding:34px 30px 30px; }
+ .hero-dark .home-optin-card .optin-title { font-size:33px; }
+ .cs-benefits-title { font-size:26px; margin-bottom:16px; }
+ .cs-benefits li { padding:16px 0; }
+ .cs-benefits strong { font-size:16px; }
+ .cs-benefits p { font-size:14px; line-height:1.5; }
+}
+@media (min-width:901px) and (max-width:1200px) {
+ .cs-wrap { padding-left:20px; padding-right:20px; grid-template-columns:minmax(0,1fr) 370px; column-gap:24px; }
+ .hero-h1 { font-size:33px; }
+ .cs-showcase { grid-template-columns:minmax(0,210px) minmax(0,1fr); gap:20px; }
+ .cs-benefits li { grid-template-columns:1fr; }
+ .cs-num { display:none; }
+}
+@media (max-width:900px) {
+ .cs-grid { display:flex; flex-direction:column; gap:28px; }
+ #optin-card { order:-1; }
+ .cs-hero { padding:16px 0 30px; }
+ .cs-intro { margin-bottom:14px; }
+ .cs-intro .eyebrow { margin-bottom:9px; }
+ .hero-h1 { font-size:28px; margin-bottom:8px; }
+ .hero-sub { font-size:14.5px; }
+ .mobile-cta-bar { display:none; }
+ .home-optin-card { padding:18px 16px 15px; border-radius:16px; }
+ .cs-card-kicker { display:none; }
+ .hero-dark .home-optin-card .optin-title { font-size:24px; margin-bottom:5px; }
+ .optin-sub { font-size:12.5px; line-height:1.4; margin-bottom:12px; }
+ #mfm-lead-form { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); column-gap:10px; }
+ #mfm-lead-form > * { grid-column:1 / -1; }
+ #mfm-lead-form > .field-group { grid-column:auto; margin-bottom:0; min-width:0; }
+ .home-optin-card .field-label { font-size:12px; margin-bottom:4px; }
+ .home-optin-card .field-input { padding:10px 10px; font-size:16px; }
+ .home-optin-card .consent-row { margin:10px 0 12px; font-size:11px; line-height:1.4; }
+ .home-optin-card .btn-copper { padding:13px 16px; font-size:16px; }
+ .cs-reassurance { margin-top:9px; font-size:11.5px; }
+ .cs-showcase { display:flex; flex-direction:column; gap:24px; }
+ .cs-mock { max-width:290px; width:100%; }
+ .cs-mobile-side { display:none; }
+ .cs-benefits { width:100%; }
+ .cs-benefits-title { font-size:23px; margin-bottom:10px; }
+ .cs-benefits li { display:grid; grid-template-columns:32px minmax(0,1fr); padding:13px 0; }
+ .cs-num { display:flex; }
+ .cs-benefits strong { font-size:15px; color:#fff; }
+ .cs-benefits p { font-size:14px; line-height:1.45; }
+}
+@media (max-width:600px) {
+ .cs-pill { display:block; position:absolute; left:50%; bottom:0; margin:0; transform:translateX(-50%); width:max-content; max-width:calc(100% + 20px); white-space:nowrap; font-size:9.5px; padding:7px 10px; }
+ .cs-mock { padding-bottom:17px; }
+}
+@media (max-width:380px) {
+ .cs-hero { padding-top:12px; }
+ .cs-intro { margin-bottom:12px; }
+ .cs-intro .eyebrow { margin-bottom:8px; padding:4px 9px; }
+ .hero-h1 { font-size:25px; margin-bottom:7px; }
+ .hero-sub { font-size:13.5px; line-height:1.4; }
+ .home-optin-card { padding:15px 13px 13px; }
+ .hero-dark .home-optin-card .optin-title { font-size:22px; }
+ .optin-sub { margin-bottom:10px; }
+}
+
+@media (min-width:901px) {
+ #optin-card { align-self:start; }
+}
+@media (min-width:1360px) {
+ .cs-wrap { max-width:1400px; grid-template-columns:minmax(0,1fr) 450px; column-gap:40px; }
+ .hero-h1 { font-size:40px; }
+ .hero-sub { font-size:17.5px; }
+ .cs-showcase { grid-template-columns:minmax(0,310px) minmax(0,1fr); }
 }
 </style>
 </head>
@@ -133,46 +268,58 @@
 <header class="site-header">
   <div class="wrap site-header-inner">
     <a class="brand-mark" href="./"><span class="brand-dot"></span>Buyer's Relief</a>
-    <a class="header-cta" href="#optin-card">Get Free PDF + Video</a>
+    <a class="header-cta" href="#optin-card">Get the Free Cheat Sheet</a>
   </div>
 </header>
 
-<section class="hero-dark">
-  <div class="wrap">
-    <div class="hero-header">
-      <div class="eyebrow" style="margin-bottom:8px;">Free 1-Page Cheat Sheet + Video</div>
+<section class="hero-dark cs-hero">
+  <div class="wrap cs-wrap">
+    <div class="cs-intro">
+      <div class="eyebrow">FREE 1-PAGE CHEAT SHEET FOR HOMEOWNERS</div>
       <h1 class="hero-h1">What if paying off your mortgage within the next few years was possible without making extra payments or changing your lifestyle?</h1>
       <p class="hero-sub">There's an 'off the menu' banking tool with different rules that can legally make that happen.</p>
     </div>
 
-    <div class="home-hero-grid">
-      <div>
-        <div class="video-frame">
-          <video id="home-pitch-video" controls playsinline preload="none" poster="assets/videos/mfm-home-pitch-poster.jpg" data-video-src="assets/videos/mfm-home-pitch.mp4"></video>
+    <div class="cs-grid">
+      <div class="cs-showcase">
+        <div class="cs-mock">
+          <div class="cs-document">
+            <img src="assets/images/mortgage-freedom-cheat-sheet.png" alt="Buyer's Relief 1-Page Mortgage Freedom Cheat Sheet" width="1020" height="1320" fetchpriority="high">
+          </div>
+          <span class="cs-pill">1-PAGE PDF | READ IN UNDER 5 MIN</span>
         </div>
 
-        <div class="hero-bundle-pills">
-          <span class="bundle-pill">&#10003; Free: The 1-Page Mortgage Freedom Cheat Sheet</span>
-          <span class="bundle-pill">&#10003; Instant Micro-Training Video</span>
-          <span class="bundle-pill">&#10003; 100% Free | Zero Bank Jargon</span>
+        <div class="cs-mobile-side">
+          <div class="cs-side-pill">FREE INSTANT DOWNLOAD</div>
+          <h2 class="cs-side-title">The 1-Page Mortgage Freedom Cheat Sheet</h2>
+          <p class="cs-side-copy">See where your mortgage payment goes and what to check, all on one visual page.</p>
         </div>
 
         <div class="mobile-cta-bar">
-          <a class="btn-copper" href="#optin-card">Unlock My Free PDF + Video Bundle &rarr;</a>
+          <a class="btn-copper" href="#optin-card">Send Me My Free Copy &rarr;</a>
+          <p class="cs-mobile-note">100% free. Unsubscribe anytime with one click.</p>
+        </div>
+
+        <div class="cs-benefits">
+          <h2 class="cs-benefits-title">Inside this free cheat sheet, you'll discover:</h2>
+          <ul>
+            <li><span class="cs-num" aria-hidden="true">1</span><div><strong>The #1 Mistake:</strong><p>Why sending random extra payments locks up your cash and refinancing resets your interest clock back to day one.</p></div></li>
+            <li><span class="cs-num" aria-hidden="true">2</span><div><strong>The 4 Numbers to Check:</strong><p>The exact benchmarks on your statement to review in under 5 minutes so you see where your payment really goes.</p></div></li>
+            <li><span class="cs-num" aria-hidden="true">3</span><div><strong>The Daily-Balance Shift:</strong><p>How an off-the-menu banking tool puts your normal everyday cash flow to work instead of a 30-year schedule.</p></div></li>
+          </ul>
         </div>
       </div>
 
       <div class="optin-card-wrap" id="optin-card">
         <div class="card-elevated home-optin-card">
-          <div style="display:inline-block;background:#FFFBEB;border:1px solid #F59E0B;color:#9A3412;font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin-bottom:8px;">Free Homeowner Giveaway Bundle</div>
-          <h2 class="optin-title">Get <em>The 1-Page Mortgage Freedom Cheat Sheet</em></h2>
-          <p class="optin-sub">Get your free 1-page visual cheat sheet and companion micro-training video.</p>
-
+          <div class="cs-card-kicker">Instant Access | Free PDF</div>
+          <h2 class="optin-title">Where should I send your free cheat sheet?</h2>
+          <p class="optin-sub">Enter your first name and email for instant access to your <span style="white-space:nowrap;">1-page</span> visual reference.</p>
           <form id="mfm-lead-form" novalidate>
             <input type="text" name="company_website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;" aria-hidden="true">
             <div class="field-group">
               <label class="field-label" for="lead-first">First Name</label>
-              <input class="field-input" type="text" id="lead-first" name="first_name" autocomplete="given-name" required placeholder="Your first name">
+              <input class="field-input" type="text" id="lead-first" name="first_name" autocomplete="given-name" required placeholder="First name">
             </div>
             <div class="field-group">
               <label class="field-label" for="lead-email">Best Email Address</label>
@@ -180,17 +327,12 @@
             </div>
             <label class="consent-row">
               <input type="checkbox" name="consent" checked required>
-              <span>Yes, send me my free copy of <em>The 1-Page Mortgage Freedom Cheat Sheet</em> + Micro-Training Video and educational updates from Buyer's Relief. Unsubscribe anytime.</span>
+              <span>Yes, send me my free copy of <em>The 1-Page Mortgage Freedom Cheat Sheet</em> and educational updates from Buyer's Relief. Unsubscribe anytime.</span>
             </label>
-            <button type="submit" class="btn-copper" id="lead-submit">Send My Free PDF + Video Bundle &rarr;</button>
+            <button type="submit" class="btn-copper" id="lead-submit">Send Me My Free Copy &rarr;</button>
+            <p class="cs-reassurance">100% free. Unsubscribe anytime with one click.</p>
             <div id="mfm-lead-status" class="status-box" role="status"></div>
           </form>
-
-          <div style="display:flex;justify-content:center;gap:14px;margin-top:10px;font-size:11px;color:#64748B;font-weight:600;flex-wrap:wrap;">
-            <span>&#128274; 100% Private</span>
-            <span>&#9889; Instant Access</span>
-            <span>&#10003; No Credit Card</span>
-          </div>
         </div>
       </div>
     </div>
@@ -210,7 +352,7 @@
         <p style="font-size:15.5px;color:var(--slate-600);margin-bottom:18px;">
           In the first decade of a traditional 30-year mortgage, <strong>70% to 86% of your payment goes straight to bank profit</strong>, leaving only a tiny sliver to reduce what you actually owe. That is why hardworking families pay on time for years and stare at a balance that barely moved.
         </p>
-        <a class="btn-copper" href="#optin-card" style="width:auto;padding:13px 26px;">Get the Free 1-Page Cheat Sheet + Video &rarr;</a>
+        <a class="btn-copper cs-lower-cta" href="#optin-card" style="width:auto;padding:13px 26px;">Send Me My Free Copy &rarr;</a>
       </div>
 
       <div class="card" style="border-top:4px solid var(--copper-500);">
@@ -251,58 +393,6 @@
   </div>
 </section>
 
-<!-- 3-POINT HOMEOWNER BREAKDOWN -->
-<section class="section">
-  <div class="wrap">
-    <div style="text-align:center;max-width:700px;margin:0 auto 36px;">
-      <div class="section-kicker">Inside Your Free Bundle</div>
-      <h2 class="section-title">See How Your Mortgage Interest Works in Under 5 Minutes</h2>
-      <p class="section-lead" style="margin:0 auto;">Your 1-page visual cheat sheet and companion micro-training video speak straight to homeowners with zero confusing banking jargon.</p>
-    </div>
-
-    <div class="grid-3">
-      <div class="card" style="border-top:4px solid var(--copper-500);">
-        <div style="width:36px;height:36px;border-radius:10px;background:var(--slate-900);color:var(--copper-400);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px;">1</div>
-        <h3 style="font-size:18px;margin-bottom:8px;">Know the 4 Numbers That Matter</h3>
-        <p style="font-size:14.5px;color:var(--slate-600);margin:0;">See how your monthly payment splits between principal and interest, and how the cash sitting in your checking account relates to your mortgage.</p>
-      </div>
-
-      <div class="card" style="border-top:4px solid var(--copper-500);">
-        <div style="width:36px;height:36px;border-radius:10px;background:var(--slate-900);color:var(--copper-400);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px;">2</div>
-        <h3 style="font-size:18px;margin-bottom:8px;">Compare Common Advice With a Smarter Path</h3>
-        <p style="font-size:14.5px;color:var(--slate-600);margin:0;">See why extra payments lock your cash behind drywall, why biweekly plans feel like jogging on a treadmill, and why refinancing resets the bank's profit clock back to Day 1.</p>
-      </div>
-
-      <div class="card" style="border-top:4px solid var(--emerald-500);">
-        <div style="width:36px;height:36px;border-radius:10px;background:var(--slate-900);color:var(--emerald-500);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px;">3</div>
-        <h3 style="font-size:18px;margin-bottom:8px;">The Off-the-Menu Banking Tool</h3>
-        <p style="font-size:14.5px;color:var(--slate-600);margin:0;">Discover the little-known banking structure exposed by a courageous former bank VP that calculates interest differently and lets your everyday cash flow work for you.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHAT'S INSIDE THE FREE BUNDLE -->
-<section class="section section-dark">
-  <div class="wrap">
-    <div class="grid-2" style="align-items:center;">
-      <div style="display:flex;justify-content:center;">
-        <img src="assets/images/mortgage-freedom-cheat-sheet.png" alt="The 1-Page Mortgage Freedom Cheat Sheet, a free visual reference" width="290" height="375" style="border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,0.5);border:1px solid rgba(245,158,11,0.35);">
-      </div>
-      <div>
-        <div class="eyebrow">100% Free Instant Download</div>
-        <h2 class="section-title" style="color:#FFFFFF;">Unlock Your 1-Page Cheat Sheet and the Micro-Training Video Today</h2>
-        <ul class="check-list" style="margin:20px 0 24px;color:#E2E8F0;">
-          <li><span class="check-icon">&#10003;</span><span><strong>The 1-Page Mortgage Freedom Cheat Sheet:</strong> A quick visual reference comparing two ways interest can be calculated, the 4 numbers every homeowner should know, and what works versus what keeps you stuck.</span></li>
-          <li><span class="check-icon">&#10003;</span><span><strong>Instant Micro-Training Video:</strong> A fast 2-minute visual walkthrough on the very next page showing how the banking structure works in everyday terms.</span></li>
-          <li><span class="check-icon">&#10003;</span><span><strong>Bonus Access to the Interactive Payoff Calculator:</strong> Test your own loan numbers right from the confirmation page.</span></li>
-        </ul>
-        <a class="btn-copper" href="#optin-card" style="width:auto;padding:15px 28px;">Send Me the Free Cheat Sheet + Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FAQ ACCORDION -->
 <section class="section">
   <div class="wrap-narrow">
@@ -312,8 +402,8 @@
     </div>
     <div class="faq-list">
       <details class="faq-item" open>
-        <summary>Are The 1-Page Mortgage Freedom Cheat Sheet and the Micro-Training Video really free?</summary>
-        <div class="faq-body">Yes. Enter your first name and email above and you are taken immediately to the download page where you can watch the micro-training video and download the 1-page visual cheat sheet right away, with no credit card required. You can review it in under 5 minutes and keep it handy.</div>
+        <summary>Is The 1-Page Mortgage Freedom Cheat Sheet really free?</summary>
+        <div class="faq-body">Yes. Enter your first name and email above and you are taken immediately to the download page where you can download the 1-page visual cheat sheet right away, with no credit card required. You can review it in under 5 minutes and keep it handy.</div>
       </details>
       <details class="faq-item">
         <summary>Do I need to earn more money or give up my current lifestyle?</summary>
@@ -386,7 +476,7 @@
     });
 
     submitBtn.disabled = true;
-    submitBtn.textContent = "Unlocking Your Free Bundle...";
+    submitBtn.textContent = "Unlocking Your Free Cheat Sheet...";
     setStatus("Saving your access and preparing your download...", "info");
 
     try {
@@ -419,12 +509,12 @@
         });
       })
       .then(function () {
-        setStatus("Success! Taking you to your Free PDF + Micro-Training Video...", "success");
+        setStatus("Success! Taking you to your free cheat sheet...", "success");
         window.location.href = "thank-you/?name=" + encodeURIComponent(firstName) + "&email=" + encodeURIComponent(email);
       })
       .catch(function (err) {
         submitBtn.disabled = false;
-        submitBtn.textContent = "Send My Free PDF + Video Bundle \u2192";
+        submitBtn.textContent = "Send Me My Free Copy \u2192";
         setStatus(err.message || "Something went wrong. Please try again in a moment.", "error");
       });
   });
